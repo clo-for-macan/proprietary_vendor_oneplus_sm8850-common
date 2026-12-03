@@ -17391,42 +17391,6 @@ cc_prebuilt_binary {
     device_specific: true,
 }
 
-cc_prebuilt_binary {
-    name: "touchDaemon",
-    owner: "oneplus",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/bin/touchDaemon",
-            ],
-            shared_libs: [
-                "libolc_vnd",
-                "vendor.oplus.hardware.touch-V2-ndk",
-                "android.frameworks.stats-V1-ndk",
-                "libcutils",
-                "liblog",
-                "libbase",
-                "libbinder",
-                "libcrypto",
-                "libhwbinder",
-                "libutils",
-                "libbinder_ndk",
-                "libtinyxml2-v36",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    device_specific: true,
-}
-
 install_symlink {
     name: "system_ext_priv-app_WfdService_lib_arm64_libwfdnative_so",
     system_ext_specific: true,
