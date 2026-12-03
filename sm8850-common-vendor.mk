@@ -1529,9 +1529,14 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.allocator-service_stock
 
 PRODUCT_COPY_FILES += \
-    vendor/oneplus/sm8850-common/proprietary/odm/etc/init/vendor-oplus-hardware-oplusSensor-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor-oplus-hardware-oplusSensor-V1-service.rc
+    vendor/oneplus/sm8850-common/proprietary/odm/etc/init/vendor-oplus-hardware-oplusSensor-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor-oplus-hardware-oplusSensor-V1-service.rc \
+    vendor/oneplus/sm8850-common/proprietary/odm/etc/init/vendor.oplus.hardware.biometrics.face@1.0-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.oplus.hardware.biometrics.face@1.0-service.rc \
+    vendor/oneplus/sm8850-common/proprietary/odm/init.oplus.face.rc:$(TARGET_COPY_OUT_ODM)/init.oplus.face.rc
 
 PRODUCT_PACKAGES += \
     liboemcrypto \
+    libstfaceunlockocl_uff \
     manifest_oplusSensor_aidl.xml \
-    vendor-oplus-hardware-oplusSensor-V1-service
+    manifest_oplus_face.xml \
+    vendor-oplus-hardware-oplusSensor-V1-service \
+    vendor.oplus.hardware.biometrics.face@1.0-service_uff
