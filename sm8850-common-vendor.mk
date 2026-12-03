@@ -1513,3 +1513,17 @@ PRODUCT_PACKAGES += \
     vendor_etc_hal_uuid_map_31_xml
 
 endif
+
+PRODUCT_COPY_FILES += \
+    vendor/oneplus/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.display.allocator-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.allocator-service.rc
+
+PRODUCT_PACKAGES += \
+    android.hardware.graphics.mapper@4.0-impl-qti-display_stock \
+    mapper.qti_stock \
+    libgralloc.qti_stock \
+    libgralloccore_stock \
+    libgrallocutils_stock \
+    vendor.qti.hardware.display.snapalloc-impl_stock \
+    mapper.qti.xml \
+    vendor.qti.hardware.display.allocator-service.xml \
+    vendor.qti.hardware.display.allocator-service_stock
