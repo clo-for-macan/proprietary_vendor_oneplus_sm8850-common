@@ -5,7 +5,7 @@
 PRODUCT_SOONG_NAMESPACES += \
     vendor/oneplus/sm8850-common
 
-ifeq ($(filter aospa_macanc penguin_macanc,$(TARGET_PRODUCT)),)
+ifeq ($(filter aospa_macanc penguin_macanc aospa_macan penguin_macan,$(TARGET_PRODUCT)),)
 PRODUCT_COPY_FILES += \
     vendor/oneplus/sm8850-common/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf
 endif
