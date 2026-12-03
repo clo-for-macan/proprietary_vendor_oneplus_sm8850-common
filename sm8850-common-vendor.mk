@@ -1527,3 +1527,6 @@ PRODUCT_PACKAGES += \
     mapper.qti.xml \
     vendor.qti.hardware.display.allocator-service.xml \
     vendor.qti.hardware.display.allocator-service_stock
+
+PRODUCT_PACKAGES += \
+    liboemcrypto
