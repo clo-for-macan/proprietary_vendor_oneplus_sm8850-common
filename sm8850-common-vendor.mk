@@ -1528,5 +1528,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.allocator-service.xml \
     vendor.qti.hardware.display.allocator-service_stock
 
+PRODUCT_COPY_FILES += \
+    vendor/oneplus/sm8850-common/proprietary/odm/etc/init/vendor-oplus-hardware-oplusSensor-V1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor-oplus-hardware-oplusSensor-V1-service.rc
+
 PRODUCT_PACKAGES += \
-    liboemcrypto
+    liboemcrypto \
+    manifest_oplusSensor_aidl.xml \
+    vendor-oplus-hardware-oplusSensor-V1-service
